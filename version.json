@@ -1,6 +1,6 @@
 {
- "version": 29,
- "size": 5645984,
- "sha256": "6662e8b50753e67c3e125e44adaff43cb9cbb0e1daddc033c2d0f9c40eedb394",
- "notes": "Чуткость к Ok Betty настраивается, повтор ловится лучше"
+ "version": 30,
+ "size": 5646288,
+ "sha256": "950acb86f99e422d1ba1c8f46eec5706266cb4001941bcd0d73fd966ee4f5199",
+ "notes": "Исправлен показ альбома Google Фото"
 }
